@@ -1,4 +1,4 @@
-# TaskFlow — Görev Yönetimi
+# TaskFlow — Görev Takip Uygulaması
 
 Flutter ve Dart ile geliştirilen Android uygulaması; görevleri öncelik, kategori ve son tarihe göre düzenlemeyi sağlar. Görevler SQLite ile cihazda, tema tercihi SharedPreferences ile saklanır.
 
@@ -6,6 +6,18 @@ Flutter ve Dart ile geliştirilen Android uygulaması; görevleri öncelik, kate
 [![Android build](https://github.com/alidanis61615/TaskFlow/actions/workflows/build-apk.yml/badge.svg?branch=main)](https://github.com/alidanis61615/TaskFlow/actions/workflows/build-apk.yml)
 
 **[Ekranlar](#ekran-görüntüleri) · [Özellikler](#özellikler) · [Kurulum](#yerelde-çalıştırma) · [Android APK indir](https://github.com/alidanis61615/TaskFlow/releases/latest)**
+
+## Ekran görüntüleri
+
+Android emülatöründe çalışan uygulamadan alınan gerçek arayüz görüntüleri. Görevler **kurgusal portföy kayıtlarıdır**. Ekranlar [Android test akışı](.github/workflows/android-demo.yml) ile yeniden oluşturulabilir.
+
+| Görev listesi | Arama ve filtreleme |
+| --- | --- |
+| <img src="docs/media/taskflow-light.png" alt="TaskFlow görev listesi ve günlük ilerleme özeti" width="260"> | <img src="docs/media/taskflow-search.png" alt="TaskFlow görev arama ve filtreleme ekranı" width="260"> |
+
+| Tamamlanan görevler | Koyu tema |
+| --- | --- |
+| <img src="docs/media/taskflow-completed.png" alt="TaskFlow tamamlanan görevler filtresi" width="260"> | <img src="docs/media/taskflow-dark.png" alt="TaskFlow koyu tema görünümü" width="260"> |
 
 ## Bu portföy sürümündeki katkım
 
@@ -23,14 +35,6 @@ Görev modeli, SQLite CRUD, kategori/öncelik/son tarih akışları ve arama/fil
 | Arama, filtreler, tema ve görev ekranları | [Ekran](lib/screens/task_home.dart) · [Görev formu](lib/widgets/task_editor.dart) · [Sorgular](lib/services/task_query.dart) |
 | Görev, SQLite sürüm geçişi ve ekran davranışları | [Otomatik testler](test/) |
 | Analiz ve test süreci | [GitHub Actions](.github/workflows/flutter-checks.yml) |
-
-## Ekran görüntüleri
-
-Android emülatöründe çalışan uygulamadan alınan gerçek arayüz görüntüleri. Görevler **kurgusal portföy kayıtlarıdır**. Ekranlar [Android test akışı](.github/workflows/android-demo.yml) ile yeniden oluşturulabilir.
-
-| Görev listesi | Arama | Tamamlanan görevler | Koyu tema |
-| --- | --- | --- | --- |
-| <img src="docs/media/taskflow-light.png" alt="TaskFlow: altı görev ve günlük özet" width="210"> | <img src="docs/media/taskflow-search.png" alt="TaskFlow: portföy görevini arama" width="210"> | <img src="docs/media/taskflow-completed.png" alt="TaskFlow: tamamlanan görevleri filtreleme" width="210"> | <img src="docs/media/taskflow-dark.png" alt="TaskFlow: kaydedilmiş koyu tema" width="210"> |
 
 ## Kısa Android demosu
 
@@ -116,3 +120,5 @@ APK analiz ve testlerden sonra derlenir. Bu sürüm, başarılı Android kontrol
 Portföy için yeniden oluşturulmuş bir görev yönetimi projesidir. Bu depo güncel bağımsız sürümü içerir; `index/projects/taskflow` klasöründeki öğrenme sürümü ayrı bir çalışmadır.
 
 **Geliştirici:** [Ali Danış](https://github.com/alidanis61615) · Mobil Teknolojileri mezunu, Yazılım Geliştirici
+
+**İletişim:** [LinkedIn](https://www.linkedin.com/in/alidanis61615/) · [alidanis61615@gmail.com](mailto:alidanis61615@gmail.com)
