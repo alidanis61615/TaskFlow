@@ -1,5 +1,11 @@
 # TaskFlow — Görev Takip Uygulaması
 
+## English overview
+
+TaskFlow is an offline Flutter task manager with SQLite persistence, priorities, categories, deadlines, search and theme preferences. The repository documents database migrations, automated tests and Android releases.
+
+---
+
 Flutter ve Dart ile geliştirilen Android uygulaması; görevleri öncelik, kategori ve son tarihe göre düzenlemeyi sağlar. Görevler SQLite ile cihazda, tema tercihi SharedPreferences ile saklanır.
 
 [![Flutter checks](https://github.com/alidanis61615/TaskFlow/actions/workflows/flutter-checks.yml/badge.svg?branch=main)](https://github.com/alidanis61615/TaskFlow/actions/workflows/flutter-checks.yml)
