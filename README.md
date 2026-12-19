@@ -1,5 +1,11 @@
 # TaskFlow — Görev Takip Uygulaması
 
+
+
+> **Offline task management | Flutter · Dart · SQLite**
+>
+> [Source code](https://github.com/alidanis61615/TaskFlow) · [Automated checks](https://github.com/alidanis61615/TaskFlow/actions) · [Developer profile](https://github.com/alidanis61615)
+
 ## English overview
 
 TaskFlow is an offline Flutter task manager with SQLite persistence, priorities, categories, deadlines, search and theme preferences. The repository documents database migrations, automated tests and Android releases.
