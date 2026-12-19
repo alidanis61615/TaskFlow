@@ -6,6 +6,12 @@
 >
 > [Source code](https://github.com/alidanis61615/TaskFlow) · [Automated checks](https://github.com/alidanis61615/TaskFlow/actions) · [Developer profile](https://github.com/alidanis61615)
 
+## Verified quality checks
+
+[Successful GitHub Actions run](https://github.com/alidanis61615/TaskFlow/actions/runs/50492307592) — Flutter static analysis and automated tests passed in this recorded run. This is historical CI evidence, not a guarantee for every subsequent commit or a physical-device test.
+
+[Latest CI results](https://github.com/alidanis61615/TaskFlow/actions)
+
 ## English overview
 
 TaskFlow is an offline Flutter task manager with SQLite persistence, priorities, categories, deadlines, search and theme preferences. The repository documents database migrations, automated tests and Android releases.
