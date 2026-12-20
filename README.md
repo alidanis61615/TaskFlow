@@ -23,10 +23,28 @@
 Mevcut SQLite şeması korunur. Aşağıdaki ekranlar ve yayın bağlantısı önceki doğrulanmış sürüme aittir; yeni APK ve görseller ayrı doğrulama gerektirir.
 
 <!-- ANDROID_REFRESH_START -->
-## Android v1.2.0 doğrulaması
+## Güncel Android ekranları — v1.2.0
 
-Flutter analiz, otomatik test ve yeni APK derlemesi başarılıdır. Yeni gerçek ekran görüntüleri ve yeniden açılış doğrulaması [Android portföy akışı](.github/workflows/android-portfolio-refresh.yml) tamamlandığında burada yayınlanacak; önceki ekranlar aşağıda korunur.
+Android API 35 emülatöründe çalışan yeni sürümden alınan gerçek ekranlar. Kayıtlar kurgusal demo verileridir. Release APK kurulmuş ve yeniden açıldıktan sonra kayıtların korunduğu doğrulanmıştır.
 
+[Android doğrulama çalışması](https://github.com/alidanis61615/TaskFlow/actions/runs/50645857393) · [APK sürümü](https://github.com/alidanis61615/TaskFlow/releases/tag/v1.2.0) · [Doğrulama kaydı](docs/media/v1.2.0/verification.json)
+
+| Görev listesi | Görev arama |
+| --- | --- |
+| <img src="docs/media/v1.2.0/taskflow-light.png" alt="Görev listesi" width="250"> | <img src="docs/media/v1.2.0/taskflow-search.png" alt="Görev arama" width="250"> |
+
+| Tamamlanan görevler | Koyu tema |
+| --- | --- |
+| <img src="docs/media/v1.2.0/taskflow-completed.png" alt="Tamamlanan görevler" width="250"> | <img src="docs/media/v1.2.0/taskflow-dark.png" alt="Koyu tema" width="250"> |
+
+| Haftalık plan | Odak modu |
+| --- | --- |
+| <img src="docs/media/v1.2.0/taskflow-planner.png" alt="Haftalık plan" width="250"> | <img src="docs/media/v1.2.0/taskflow-focus.png" alt="Odak modu" width="250"> |
+
+### APK yeniden açıldığında
+<img src="docs/media/v1.2.0/reopened-release.png" alt="Release APK yeniden açıldığında" width="250">
+
+Fiziksel cihaz testi yapılmamıştır.
 <!-- ANDROID_REFRESH_END -->
 
 ## English overview
