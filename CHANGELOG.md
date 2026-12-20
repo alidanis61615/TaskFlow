@@ -1,3 +1,8 @@
+## 1.2.0
+
+- Haftalık plan, kategori analizi ve odak zamanlayıcısı.
+- Arama iyileştirmesi ve yeni testler.
+
 # Changelog
 
 ## 1.1.1 — 2026-10-14

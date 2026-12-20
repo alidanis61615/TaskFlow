@@ -10,7 +10,7 @@ class TaskQuery {
     int filter = 0,
     TaskSort sort = TaskSort.priority,
   }) {
-    final query = search.toLowerCase();
+    final query = search.trim().toLowerCase();
     final shown = tasks.where((task) {
       final matches = '${task.title} ${task.description}'
           .toLowerCase()

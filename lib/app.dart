@@ -32,9 +32,9 @@ class _TaskFlowAppState extends State<TaskFlowApp> {
   Widget build(BuildContext context) => MaterialApp(
     title: 'TaskFlow',
     debugShowCheckedModeBanner: false,
-    theme: ThemeData(colorSchemeSeed: Colors.indigo, useMaterial3: true),
+    theme: ThemeData(colorSchemeSeed: const Color(0xFF385AC9), useMaterial3: true),
     darkTheme: ThemeData(
-      colorSchemeSeed: Colors.indigo,
+      colorSchemeSeed: const Color(0xFF385AC9),
       brightness: Brightness.dark,
       useMaterial3: true,
     ),

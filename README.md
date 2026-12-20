@@ -12,6 +12,16 @@
 
 [Latest CI results](https://github.com/alidanis61615/TaskFlow/actions)
 
+## Yeni kaynak sürümü — Haftalık plan ve odak modu
+
+- **Haftalık plan:** Geciken, bugün/yarın, sonraki yedi gün ve tarihsiz aktif görevleri ayrı görüntüle. Kategori bazında tamamlanma oranlarını incele.
+- **Odak modu:** 5/15/25/45 dakikalık süre seçimi, başlat/duraklat/sıfırla özellikleri; geçen süreyi Stopwatch ile hesaplar. Ekrandan çıkıldığında oturum sonlanır.
+- Yeni plan ve odak modu ekranlarına ana sayfanın üst çubuğundan erişilir.
+- Görev aramasında baştaki/sondaki boşluklar yok sayılır.
+- Yeni testler: takvim grupları, kategori istatistiği ve odak kontrolü.
+
+Mevcut SQLite şeması korunur. Aşağıdaki ekranlar ve yayın bağlantısı önceki doğrulanmış sürüme aittir; yeni APK ve görseller ayrı doğrulama gerektirir.
+
 ## English overview
 
 TaskFlow is an offline Flutter task manager with SQLite persistence, priorities, categories, deadlines, search and theme preferences. The repository documents database migrations, automated tests and Android releases.

@@ -5,6 +5,8 @@ import '../services/task_database.dart';
 import '../services/task_repository.dart';
 import '../services/task_query.dart';
 import '../widgets/task_editor.dart';
+import 'planner_screen.dart';
+import 'focus_screen.dart';
 
 class TaskHome extends StatefulWidget {
   final VoidCallback onThemeToggle;
@@ -124,6 +126,20 @@ class _TaskHomeState extends State<TaskHome> {
         title: const Text('TaskFlow'),
         actions: [
           IconButton(
+            tooltip: 'Haftalık plan',
+            icon: const Icon(Icons.calendar_month_outlined),
+            onPressed: () => Navigator.of(context).push(MaterialPageRoute<void>(
+              builder: (_) => PlannerScreen(tasks: List.of(tasks)),
+            )),
+          ),
+          IconButton(
+            tooltip: 'Odak modu',
+            icon: const Icon(Icons.timer_outlined),
+            onPressed: () => Navigator.of(context).push(MaterialPageRoute<void>(
+              builder: (_) => const FocusScreen(),
+            )),
+          ),
+          IconButton(
             onPressed: widget.onThemeToggle,
             icon: Icon(widget.dark ? Icons.light_mode : Icons.dark_mode),
             tooltip: 'Tema değiştir',
@@ -149,6 +165,7 @@ class _TaskHomeState extends State<TaskHome> {
               ),
             ),
           Card(
+            color: Theme.of(context).colorScheme.primaryContainer,
             child: Padding(
               padding: const EdgeInsets.all(16),
               child: Column(
