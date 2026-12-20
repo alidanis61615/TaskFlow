@@ -22,6 +22,13 @@
 
 Mevcut SQLite şeması korunur. Aşağıdaki ekranlar ve yayın bağlantısı önceki doğrulanmış sürüme aittir; yeni APK ve görseller ayrı doğrulama gerektirir.
 
+<!-- ANDROID_REFRESH_START -->
+## Android v1.2.0 doğrulaması
+
+Flutter analiz, otomatik test ve yeni APK derlemesi başarılıdır. Yeni gerçek ekran görüntüleri ve yeniden açılış doğrulaması [Android portföy akışı](.github/workflows/android-portfolio-refresh.yml) tamamlandığında burada yayınlanacak; önceki ekranlar aşağıda korunur.
+
+<!-- ANDROID_REFRESH_END -->
+
 ## English overview
 
 TaskFlow is an offline Flutter task manager with SQLite persistence, priorities, categories, deadlines, search and theme preferences. The repository documents database migrations, automated tests and Android releases.
