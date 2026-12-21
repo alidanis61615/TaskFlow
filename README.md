@@ -20,7 +20,7 @@
 - Görev aramasında baştaki/sondaki boşluklar yok sayılır.
 - Yeni testler: takvim grupları, kategori istatistiği ve odak kontrolü.
 
-Mevcut SQLite şeması korunur. Aşağıdaki ekranlar ve yayın bağlantısı önceki doğrulanmış sürüme aittir; yeni APK ve görseller ayrı doğrulama gerektirir.
+Mevcut SQLite şeması korunur. v1.2.0 sürümünün aşağıdaki ekranları ve release APK’sı [Android doğrulama çalışmasında](https://github.com/alidanis61615/TaskFlow/actions/runs/50645857393) başarıyla doğrulanmıştır. Fiziksel cihaz testi yapılmamıştır.
 
 <!-- ANDROID_REFRESH_START -->
 ## Güncel Android ekranları — v1.2.0
@@ -58,9 +58,9 @@ Flutter ve Dart ile geliştirilen Android uygulaması; görevleri öncelik, kate
 [![Flutter checks](https://github.com/alidanis61615/TaskFlow/actions/workflows/flutter-checks.yml/badge.svg?branch=main)](https://github.com/alidanis61615/TaskFlow/actions/workflows/flutter-checks.yml)
 [![Android build](https://github.com/alidanis61615/TaskFlow/actions/workflows/build-apk.yml/badge.svg?branch=main)](https://github.com/alidanis61615/TaskFlow/actions/workflows/build-apk.yml)
 
-**[Ekranlar](#ekran-görüntüleri) · [Özellikler](#özellikler) · [Kurulum](#yerelde-çalıştırma) · [Android APK indir](https://github.com/alidanis61615/TaskFlow/releases/latest)**
+**[Güncel ekranlar](#güncel-android-ekranları--v120) · [Özellikler](#özellikler) · [Kurulum](#yerelde-çalıştırma) · [Android APK indir](https://github.com/alidanis61615/TaskFlow/releases/latest)**
 
-## Ekran görüntüleri
+## Önceki sürüm arşivi — ekran görüntüleri
 
 Android emülatöründe çalışan uygulamadan alınan gerçek arayüz görüntüleri. Görevler **kurgusal portföy kayıtlarıdır**. Ekranlar [Android test akışı](.github/workflows/android-demo.yml) ile yeniden oluşturulabilir.
 
@@ -166,7 +166,7 @@ Testler; görev ekleme/düzenleme/tamamlama/silme, sürüm 1 → 3 veritabanı g
 
 **[GitHub Releases → Android APK indir](https://github.com/alidanis61615/TaskFlow/releases/latest)**. Sürüm sayfasının **Assets** bölümündeki `TaskFlow-Android.apk` dosyasını indirin. Kalıcı sürüm dosyası, geçici Actions artefaktının saklama süresine bağlı değildir.
 
-APK analiz ve testlerden sonra derlenir. Bu sürüm, başarılı Android kontrolünde kurulan APK'nın aynısını yayımlar; kaynak commit ve çalışma numarası [doğrulama kaydında](docs/media/verification.json) bulunur. Yayın iş akışı, kaynağın kontrol sonrasında değişmediğini doğrular. APK portföy demosudur; mağaza dağıtımı için ayrı üretim imzası gerekir.
+APK analiz ve testlerden sonra derlenir. Bu sürüm, başarılı Android kontrolünde kurulan APK'nın aynısını yayımlar; kaynak commit ve çalışma numarası [güncel doğrulama kaydında](docs/media/v1.2.0/verification.json) bulunur. Yayın iş akışı, kaynağın kontrol sonrasında değişmediğini doğrular. APK portföy demosudur; mağaza dağıtımı için ayrı üretim imzası gerekir.
 
 ## Proje hakkında
 
